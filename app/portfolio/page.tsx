@@ -8,7 +8,7 @@ import { SectionHeading } from "@/components/SectionHeading";
 export const metadata: Metadata = {
   title: "Portfolio",
   description:
-    "Browse Opticore Solutions portfolio concepts for web, SaaS, automation, CRM, billing, and inventory software projects.",
+    "Browse OptiCore Solutions portfolio concepts for web, SaaS, automation, CRM, billing, and inventory software projects.",
 };
 
 export default function PortfolioPage() {
@@ -18,8 +18,8 @@ export default function PortfolioPage() {
         <div className="mx-auto max-w-7xl">
           <SectionHeading
             eyebrow="Portfolio"
-            title="Software concepts with business substance"
-            description="Explore sample projects across automation, SaaS dashboards, web experiences, and commerce workflows."
+            title="Our product and the systems we build"
+            description="OptiCore DMS is our own product, in active development and open for free pilots. The other cards are solution concepts we can build or tailor for your business."
           />
           <div className="mt-12">
             <PortfolioFilterGrid />

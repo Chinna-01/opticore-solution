@@ -5,7 +5,9 @@ import { PortfolioCard } from "@/components/cards/PortfolioCard";
 import { ServiceCard } from "@/components/cards/ServiceCard";
 import { PageShell } from "@/components/layout/PageShell";
 import { CTASection } from "@/components/sections/CTASection";
+import { DmsSection } from "@/components/sections/DmsSection";
 import { HeroSection } from "@/components/sections/HeroSection";
+import { PilotSection } from "@/components/sections/PilotSection";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Button } from "@/components/ui/button";
 import {
@@ -13,7 +15,6 @@ import {
   processSteps,
   services,
   technologies,
-  testimonials,
   trustSignals,
 } from "@/data/site";
 
@@ -22,12 +23,14 @@ export default function Home() {
     <PageShell>
       <HeroSection />
 
+      <DmsSection />
+
       <section className="px-4 py-20 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl">
           <SectionHeading
             eyebrow="Services"
             title="Everything your business needs to run with digital clarity"
-            description="From customer acquisition to stock, billing, and reporting, Opticore Solutions builds practical systems that fit how your business works."
+            description="From customer acquisition to stock, billing, and reporting, OptiCore Solutions builds practical systems that fit how your business works."
           />
           <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {services.slice(0, 6).map((service, index) => (
@@ -63,8 +66,8 @@ export default function Home() {
             <SectionHeading
               align="left"
               eyebrow="Portfolio"
-              title="Recent solution concepts"
-              description="Sample builds showing the kind of business workflows and product experiences we create."
+              title="Our product and solution concepts"
+              description="OptiCore DMS is in active development. The others are concepts showing the kind of systems we build on request."
             />
             <Button asChild variant="outline">
               <Link href="/portfolio">
@@ -128,24 +131,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="px-4 py-20 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-7xl">
-          <SectionHeading eyebrow="Client voice" title="Trusted for clarity and execution" />
-          <div className="mt-12 grid gap-6 md:grid-cols-3">
-            {testimonials.map((item) => (
-              <figure className="rounded-2xl border border-slate-200 bg-white p-6 dark:border-white/10 dark:bg-white/[0.04]" key={item.author}>
-                <blockquote className="leading-7 text-slate-600 dark:text-slate-300">
-                  &quot;{item.quote}&quot;
-                </blockquote>
-                <figcaption className="mt-6">
-                  <p className="font-semibold">{item.author}</p>
-                  <p className="text-sm text-slate-500 dark:text-slate-400">{item.role}</p>
-                </figcaption>
-              </figure>
-            ))}
-          </div>
-        </div>
-      </section>
+      <PilotSection />
 
       <CTASection />
     </PageShell>

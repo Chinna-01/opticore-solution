@@ -2,9 +2,10 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ExternalLink, MessageSquareText } from "lucide-react";
+import { MessageCircle, MessageSquareText } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
+import { whatsappLink } from "@/data/site";
 import type { PortfolioProject } from "@/types/site";
 
 export function PortfolioCard({
@@ -24,6 +25,9 @@ export function PortfolioCard({
       whileInView={{ opacity: 1, y: 0 }}
     >
       <div className={`relative h-56 bg-gradient-to-br ${project.image}`}>
+        <span className="absolute right-4 top-4 z-10 rounded-full bg-slate-950/70 px-3 py-1 text-xs font-semibold text-white backdrop-blur">
+          {project.status}
+        </span>
         <div className="absolute inset-6 rounded-2xl border border-white/20 bg-white/10 p-5 shadow-2xl backdrop-blur-md transition group-hover:scale-[1.03]">
           <div className="h-4 w-28 rounded-full bg-white/70" />
           <div className="mt-8 grid grid-cols-3 gap-3">
@@ -62,10 +66,14 @@ export function PortfolioCard({
             </Link>
           </Button>
           <Button asChild size="sm">
-            <Link href={project.live}>
-              <ExternalLink />
-              Live demo
-            </Link>
+            <a
+              href={whatsappLink(`Hi OptiCore, I would like a free demo of ${project.title}.`)}
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <MessageCircle />
+              Free demo
+            </a>
           </Button>
         </div>
       </div>

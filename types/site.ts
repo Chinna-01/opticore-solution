@@ -9,13 +9,8 @@ export type PortfolioProject = {
   title: string;
   description: string;
   category: "Web" | "Automation" | "SaaS" | "Commerce";
+  status: string;
   image: string;
   tech: string[];
   live: string;
-};
-
-export type Testimonial = {
-  quote: string;
-  author: string;
-  role: string;
 };

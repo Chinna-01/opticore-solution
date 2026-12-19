@@ -9,7 +9,7 @@ import { aboutTimeline, technologies, trustSignals } from "@/data/site";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Learn about Opticore Solutions' mission, vision, founder mindset, technology stack, business goals, and delivery principles.",
+    "Learn about OptiCore Solutions' mission, vision, founder mindset, technology stack, business goals, and delivery principles.",
 };
 
 export default function AboutPage() {
@@ -20,7 +20,7 @@ export default function AboutPage() {
           <SectionHeading
             eyebrow="About"
             title="A software company built around useful digital transformation"
-            description="Opticore Solutions partners with growing businesses to turn scattered workflows into clean, connected, and scalable software."
+            description="OptiCore Solutions partners with growing businesses to turn scattered workflows into clean, connected, and scalable software."
           />
 
           <div className="mt-12 grid gap-6 lg:grid-cols-3">
@@ -68,7 +68,7 @@ export default function AboutPage() {
             </p>
             <h2 className="mt-3 text-3xl font-semibold">Built with product taste and engineering discipline</h2>
             <p className="mt-4 leading-8 text-slate-600 dark:text-slate-300">
-              Opticore Solutions is shaped by a founder-led mindset: understand the business first,
+              OptiCore Solutions is shaped by a founder-led mindset: understand the business first,
               design the workflow clearly, then build software that feels fast, polished, and maintainable.
             </p>
           </div>

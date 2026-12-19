@@ -10,7 +10,7 @@ import { services } from "@/data/site";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Explore Opticore Solutions services including web development, inventory management, CRM/SFA, billing software, business automation, hosting, and API integration.",
+    "Explore OptiCore Solutions services including web development, inventory management, CRM/SFA, billing software, business automation, hosting, and API integration.",
 };
 
 export default function ServicesPage() {
@@ -25,7 +25,7 @@ export default function ServicesPage() {
           />
           <div className="mt-10 overflow-hidden rounded-3xl border border-slate-200 bg-white p-3 shadow-2xl shadow-cyan-500/10 dark:border-white/10 dark:bg-white/[0.04]">
             <Image
-              alt="Opticore Solutions services for manufacturing and trading businesses"
+              alt="OptiCore Solutions services for manufacturing and trading businesses"
               className="h-auto w-full rounded-2xl object-cover"
               height={950}
               priority

@@ -14,13 +14,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://opticore.solution"),
+  metadataBase: new URL("https://opticoresolution.vercel.app"),
   title: {
-    default: "Opticore Solutions | Smart Digital Solutions",
-    template: "%s | Opticore Solutions",
+    default: "OptiCore Solutions | Distribution, Inventory & Sales Software",
+    template: "%s | OptiCore Solutions",
   },
   description:
-    "Opticore Solutions builds premium web development, business automation, inventory, CRM/SFA, billing, hosting, and API integration solutions.",
+    "OptiCore Solutions builds OptiCore DMS and custom inventory, sales force automation, van sales, billing and ERP integration software for manufacturing, trading and distribution businesses. Free demo and pilot available.",
   icons: {
     icon: [
       { url: "/icon.png", type: "image/png" },
@@ -30,7 +30,10 @@ export const metadata: Metadata = {
     apple: "/brand/op-core-logo.png",
   },
   keywords: [
-    "Opticore Solutions",
+    "OptiCore Solutions",
+    "OptiCore DMS",
+    "distribution management software",
+    "van sales software",
     "business automation",
     "inventory management software",
     "CRM",
@@ -39,10 +42,27 @@ export const metadata: Metadata = {
     "web development",
   ],
   openGraph: {
-    title: "Opticore Solutions",
-    description: "Building smart digital solutions for modern businesses.",
-    siteName: "Opticore Solutions",
+    title: "OptiCore Solutions | Software that runs your distribution business",
+    description:
+      "Inventory, sales force automation, van sales, billing and ERP integrations. Free demo and pilot for founding clients.",
+    siteName: "OptiCore Solutions",
+    url: "/",
+    locale: "en_IN",
     type: "website",
+    images: [
+      {
+        url: "/brand/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "OptiCore Solutions: software that runs your distribution business. Free demo and pilot.",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "OptiCore Solutions | Software that runs your distribution business",
+    description: "Inventory, SFA, van sales, billing and ERP integrations. Free demo and pilot.",
+    images: ["/brand/og-image.jpg"],
   },
 };
 
