@@ -92,7 +92,7 @@ export const technologies = [
 ];
 
 export const contact = {
-  email: "chinna@opticoresolution.com",
+  email: "contact@opticoresolution.com",
   phone: "+91 7337375742",
   whatsapp: "917337375742",
   linkedin: "https://www.linkedin.com/in/obaiah-mopuri/",
