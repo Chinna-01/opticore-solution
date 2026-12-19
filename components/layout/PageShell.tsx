@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
+import { NextPageLink } from "@/components/layout/NextPageLink";
 import { MessageCircle } from "lucide-react";
 
 import { demoMessage, whatsappLink } from "@/data/site";
@@ -11,6 +12,7 @@ export function PageShell({ children }: { children: ReactNode }) {
     <div className="min-h-screen overflow-hidden bg-slate-50 text-slate-950 dark:bg-slate-950 dark:text-white">
       <Navbar />
       <main>{children}</main>
+      <NextPageLink />
       <Footer />
       <a
         aria-label="Chat on WhatsApp"
