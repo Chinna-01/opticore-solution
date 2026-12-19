@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { ArrowRight, MessageCircle } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
-import { stats } from "@/data/site";
+import { demoMessage, stats, whatsappLink } from "@/data/site";
 
 export function HeroSection() {
   return (
@@ -23,7 +23,7 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
           >
-            Software, automation, and digital growth systems
+            Free demo and pilot open for founding clients
           </motion.p>
           <motion.h1
             className="mt-6 max-w-4xl text-5xl font-semibold tracking-tight text-slate-950 dark:text-white sm:text-6xl lg:text-7xl"
@@ -31,7 +31,7 @@ export function HeroSection() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 }}
           >
-            Building Smart Digital Solutions
+            Software that runs your distribution business
           </motion.h1>
           <motion.p
             className="mt-6 max-w-2xl text-lg leading-8 text-slate-600 dark:text-slate-300"
@@ -39,8 +39,9 @@ export function HeroSection() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
           >
-            Opticore Solutions designs business automation, inventory systems, CRM/SFA tools,
-            billing software, websites, hosting, and API integrations that help teams work smarter.
+            OptiCore Solutions builds inventory, sales force automation, van sales, billing and ERP
+            integrations for manufacturing, trading and distribution businesses. Try our OptiCore DMS
+            free and help shape it with your feedback.
           </motion.p>
           <motion.div
             className="mt-8 flex flex-wrap gap-3"
@@ -49,15 +50,15 @@ export function HeroSection() {
             transition={{ delay: 0.3 }}
           >
             <Button asChild size="lg">
-              <Link href="/contact">
-                Get Started
-                <ArrowRight />
-              </Link>
+              <a href={whatsappLink(demoMessage)} rel="noopener noreferrer" target="_blank">
+                <MessageCircle />
+                Book a free demo
+              </a>
             </Button>
             <Button asChild size="lg" variant="outline">
-              <Link href="/contact">
-                <MessageCircle />
-                Contact Us
+              <Link href="/#opticore-dms">
+                See OptiCore DMS
+                <ArrowRight />
               </Link>
             </Button>
           </motion.div>
@@ -71,7 +72,7 @@ export function HeroSection() {
         >
           <div className="overflow-hidden rounded-3xl border border-white/20 bg-white/70 p-3 shadow-2xl shadow-slate-950/10 backdrop-blur-2xl dark:bg-white/[0.06] dark:shadow-cyan-500/10">
             <Image
-              alt="Opticore Solutions custom software solutions cover"
+              alt="OptiCore Solutions custom software solutions cover"
               className="h-auto w-full rounded-2xl object-cover"
               height={950}
               priority

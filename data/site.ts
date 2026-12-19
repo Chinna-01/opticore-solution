@@ -1,5 +1,9 @@
 import {
   BarChart3,
+  BriefcaseBusiness,
+  Code2,
+  Mail,
+  MessageCircle,
   Bot,
   DatabaseZap,
   Globe2,
@@ -9,7 +13,7 @@ import {
   ShieldCheck,
 } from "lucide-react";
 
-import type { PortfolioProject, Service, Testimonial } from "@/types/site";
+import type { PortfolioProject, Service } from "@/types/site";
 
 export const navItems = [
   { label: "Home", href: "/" },
@@ -76,81 +80,132 @@ export const technologies = [
   "React",
   "TypeScript",
   "Tailwind CSS",
-  "Node.js",
-  "PostgreSQL",
+  ".NET Core",
+  "Angular",
+  "React Native",
   "SQL Server",
-  "Prisma",
+  "Oracle",
   "REST APIs",
   "Vercel",
   "Azure",
   "Docker",
 ];
 
+export const contact = {
+  email: "contact@opticoresolution.com",
+  phone: "+91 7337375742",
+  whatsapp: "917337375742",
+  linkedin: "https://www.linkedin.com/in/obaiah-mopuri/",
+  github: "https://github.com/Chinna-01",
+  site: "https://opticoresolution.vercel.app",
+};
+
+export function whatsappLink(message: string) {
+  return `https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(message)}`;
+}
+
+export const socialLinks = [
+  { label: "WhatsApp", href: `https://wa.me/${contact.whatsapp}`, icon: MessageCircle },
+  { label: "LinkedIn", href: contact.linkedin, icon: BriefcaseBusiness },
+  { label: "GitHub", href: contact.github, icon: Code2 },
+  { label: "Email", href: `mailto:${contact.email}`, icon: Mail },
+];
+
+export const demoMessage =
+  "Hi OptiCore, I would like a free demo of OptiCore DMS for my business.";
+
 export const portfolioProjects: PortfolioProject[] = [
   {
-    title: "OptiStock Cloud",
+    title: "OptiCore DMS",
     description:
-      "Inventory control dashboard with purchase, sales, warehouse, and stock aging analytics.",
+      "Our own distribution management platform: warehouse and stock, sales orders and invoices, van sales, field sales (SFA), collections, approvals and reports, with a web back office and an offline mobile app.",
     category: "SaaS",
+    status: "In active development",
+    image: "from-blue-500 via-cyan-500 to-sky-400",
+    tech: [".NET API", "Angular", "React Native", "SQL Server"],
+    live: "/contact",
+  },
+  {
+    title: "Inventory and warehouse control",
+    description:
+      "Concept: purchase, goods receipt, stock balance, batch and expiry tracking, transfers and stock counts for trading businesses.",
+    category: "SaaS",
+    status: "Solution concept",
     image: "from-cyan-400 via-blue-500 to-violet-600",
     tech: ["Next.js", "SQL Server", "Tailwind"],
-    live: "#",
+    live: "/contact",
   },
   {
-    title: "FieldPulse CRM",
+    title: "Field sales automation (SFA)",
     description:
-      "Sales force automation for lead routing, field visits, follow-ups, and manager reports.",
+      "Concept: beat plans, visit tracking, orders on the go and manager reports, based on years of building SFA and van sales systems.",
     category: "Automation",
+    status: "Solution concept",
     image: "from-indigo-400 via-fuchsia-500 to-rose-500",
-    tech: ["React", "Node.js", "Maps API"],
-    live: "#",
+    tech: ["React Native", ".NET", "Maps"],
+    live: "/contact",
   },
   {
-    title: "InvoiceFlow Pro",
+    title: "Billing and GST invoicing",
     description:
-      "Billing and quotation system with customer ledgers, tax-ready exports, and payment logs.",
+      "Concept: quotations, tax-ready invoices, customer ledgers, payment records and exportable reports.",
     category: "Commerce",
+    status: "Solution concept",
     image: "from-emerald-400 via-cyan-500 to-blue-600",
-    tech: ["TypeScript", "Prisma", "PostgreSQL"],
-    live: "#",
+    tech: ["TypeScript", ".NET", "SQL Server"],
+    live: "/contact",
   },
   {
-    title: "LaunchSite Studio",
+    title: "Business website with lead capture",
     description:
-      "Premium responsive website for a service business with SEO pages and lead capture.",
+      "Concept: fast, responsive website with SEO pages, WhatsApp enquiry and a simple lead inbox for service businesses.",
     category: "Web",
+    status: "Solution concept",
     image: "from-sky-400 via-violet-500 to-purple-700",
     tech: ["Next.js", "Framer Motion", "SEO"],
-    live: "#",
+    live: "/contact",
   },
 ];
 
-export const testimonials: Testimonial[] = [
-  {
-    quote:
-      "Opticore Solutions translated our operations into clean software without making the process feel heavy.",
-    author: "Ravi Mehta",
-    role: "Operations Director",
-  },
-  {
-    quote:
-      "The team gave us a practical roadmap, strong UI, and automation that our sales team actually uses.",
-    author: "Ananya Rao",
-    role: "Founder, Growth Retail",
-  },
-  {
-    quote:
-      "They understand business workflows as well as code, which made the final system much sharper.",
-    author: "Kiran Shah",
-    role: "Managing Partner",
-  },
+export const dmsModules = [
+  { title: "Warehouse & inventory", text: "GRN, stock balance, batch and expiry, transfers, stock counts." },
+  { title: "Sales & delivery", text: "Quotations, sales orders, invoices, returns and credit control." },
+  { title: "Van sales", text: "Van loading, route journeys, end-of-day audit and cash settlement." },
+  { title: "Field sales (SFA)", text: "Beat plans, GPS visits, targets and team productivity." },
+  { title: "Finance & collections", text: "Receipts, customer ledger, cheques and receivable ageing." },
+  { title: "Reports & approvals", text: "Sales, stock and collection reports with an approval inbox." },
 ];
+
+export const dmsHighlights = [
+  "GST (GSTIN, HSN/SAC) and VAT ready",
+  "English and Arabic with full RTL",
+  "Role-based access and full audit trail",
+  "Offline mobile app for drivers and sales reps",
+];
+
+export const pilotOffer = {
+  title: "Founding client pilot program",
+  description:
+    "We are onboarding our first distribution, trading and manufacturing businesses. Get OptiCore DMS free during the pilot in exchange for honest feedback.",
+  perks: [
+    "Free 30-minute live demo on a call or in person",
+    "Free pilot setup with your own products, customers and routes",
+    "Direct WhatsApp line to the founder during the pilot",
+    "Founding-client pricing locked in if you continue",
+  ],
+  steps: [
+    { title: "Book a demo", text: "Tell us how you sell and deliver today." },
+    { title: "Free pilot", text: "Use OptiCore DMS with one branch or team." },
+    { title: "Share feedback", text: "Short weekly check-ins on what works and what does not." },
+    { title: "Go live", text: "Roll out with founding-client pricing." },
+  ],
+};
 
 export const stats = [
-  { value: "40+", label: "Digital workflows shipped" },
-  { value: "99%", label: "Deployment-focused uptime goal" },
-  { value: "7", label: "Core service verticals" },
-  { value: "24/7", label: "Support mindset" },
+  { value: "4+ yrs", label: "Building SFA, van sales and ERP integrations" },
+  { value: "GST & VAT", label: "Tax-ready for India and the Gulf" },
+  { value: "Web + Mobile", label: "Back office and offline field app" },
+  { value: "Free", label: "Demo and pilot for founding clients" },
 ];
 
 export const processSteps = [
@@ -162,11 +217,11 @@ export const processSteps = [
 ];
 
 export const aboutTimeline = [
-  { year: "2022", title: "Started With Business Websites" },
-  { year: "2023", title: "Expanded Into Automation Tools" },
-  { year: "2024", title: "Built Inventory And Billing Systems" },
-  { year: "2025", title: "Focused On Scalable SaaS Delivery" },
-  { year: "2026", title: "Growing Opticore Solutions As A Product Studio" },
+  { year: "2022", title: "Started building SFA and van sales systems" },
+  { year: "2023", title: "Integrated with ERPs like Dynamics 365 and SAP" },
+  { year: "2024", title: "Built stock, order and data integration tools" },
+  { year: "2025", title: "Moved into enterprise IT operations" },
+  { year: "2026", title: "Founded OptiCore and started OptiCore DMS" },
 ];
 
 export const trustSignals = [

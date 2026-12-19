@@ -1,8 +1,8 @@
 import Link from "next/link";
 import Image from "next/image";
-import { BriefcaseBusiness, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
 
-import { navItems, services } from "@/data/site";
+import { contact, navItems, services, socialLinks } from "@/data/site";
 
 export function Footer() {
   return (
@@ -12,25 +12,27 @@ export function Footer() {
           <div className="flex items-center gap-3">
             <span className="relative size-12 overflow-hidden rounded-xl border border-blue-200/80 bg-[linear-gradient(135deg,#ffffff_0%,#eff8ff_46%,#dbeeff_100%)] shadow-lg shadow-blue-300/30 ring-1 ring-white/80">
               <Image
-                alt="Opticore Solutions logo"
+                alt="OptiCore Solutions logo"
                 className="object-contain"
                 fill
                 sizes="48px"
                 src="/brand/op-core-logo.png"
               />
             </span>
-            <h2 className="text-xl font-bold text-slate-950 dark:text-white">Opticore Solutions</h2>
+            <h2 className="text-xl font-bold text-slate-950 dark:text-white">OptiCore Solutions</h2>
           </div>
           <p className="mt-4 max-w-sm leading-7">
-            Premium software, automation, CRM, inventory, billing, and web solutions for ambitious businesses.
+            Makers of OptiCore DMS. Inventory, sales force automation, van sales, billing and ERP integrations for growing businesses.
           </p>
           <div className="mt-5 flex gap-3">
-            {[BriefcaseBusiness, MessageCircle, Mail].map((Icon, index) => (
+            {socialLinks.map(({ label, href, icon: Icon }) => (
               <a
-                aria-label="Social link"
+                aria-label={label}
                 className="grid size-10 place-items-center rounded-lg border border-slate-200 bg-slate-50 text-slate-700 transition hover:-translate-y-0.5 hover:text-cyan-500 dark:border-white/10 dark:bg-white/5 dark:text-slate-200"
-                href="#"
-                key={index}
+                href={href}
+                key={label}
+                rel="noopener noreferrer"
+                target="_blank"
               >
                 <Icon className="size-4" />
               </a>
@@ -60,14 +62,14 @@ export function Footer() {
         <div>
           <h3 className="font-semibold text-slate-950 dark:text-white">Contact</h3>
           <div className="mt-4 grid gap-4 text-sm">
-            <span className="flex items-center gap-3">
+            <a className="flex items-center gap-3 hover:text-cyan-500" href={`mailto:${contact.email}`}>
               <Mail className="size-4 text-cyan-500" />
-              chinna@opticoresolution.com
-            </span>
-            <span className="flex items-center gap-3">
+              {contact.email}
+            </a>
+            <a className="flex items-center gap-3 hover:text-cyan-500" href={`tel:${contact.phone.replace(/\s/g, "")}`}>
               <Phone className="size-4 text-cyan-500" />
-              +91 7337375742
-            </span>
+              {contact.phone}
+            </a>
             <span className="flex items-center gap-3">
               <MapPin className="size-4 text-cyan-500" />
               India, serving global clients
@@ -76,7 +78,7 @@ export function Footer() {
         </div>
       </div>
       <div className="border-t border-slate-200 px-4 py-5 text-center text-sm dark:border-white/10">
-        Copyright 2026 Opticore Solutions. All rights reserved.
+        © {new Date().getFullYear()} OptiCore Solutions. All rights reserved.
       </div>
     </footer>
   );

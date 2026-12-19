@@ -27,7 +27,7 @@ export function Navbar() {
         <Link className="flex items-center gap-2" href="/" onClick={() => setOpen(false)}>
           <span className="relative size-10 overflow-hidden rounded-xl border border-blue-200/80 bg-[linear-gradient(135deg,#ffffff_0%,#eff8ff_46%,#dbeeff_100%)] shadow-lg shadow-blue-300/30 ring-1 ring-white/80">
             <Image
-              alt="Opticore Solutions logo"
+              alt="OptiCore Solutions logo"
               className="object-contain"
               fill
               priority
@@ -36,7 +36,7 @@ export function Navbar() {
             />
           </span>
           <span className="text-base font-bold tracking-tight text-slate-950 dark:text-white">
-            Opticore Solutions
+            OptiCore Solutions
           </span>
         </Link>
 
@@ -59,7 +59,7 @@ export function Navbar() {
         <div className="hidden items-center gap-2 md:flex">
           <ThemeToggle />
           <Button asChild>
-            <Link href="/contact">Get Started</Link>
+            <Link href="/contact">Free demo</Link>
           </Button>
         </div>
 
